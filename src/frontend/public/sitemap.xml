@@ -5,103 +5,103 @@
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://ai-directory.tatnet.app/</loc>
-    <lastmod>2026-12-09T16:09:05.308Z</lastmod>
+    <lastmod>2026-12-10T17:52:20.029Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/developers</loc>
-    <lastmod>2026-12-09T16:09:05.308Z</lastmod>
+    <lastmod>2026-12-10T17:52:20.029Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/users</loc>
-    <lastmod>2026-12-09T16:09:05.308Z</lastmod>
+    <lastmod>2026-12-10T17:52:20.029Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/startups</loc>
-    <lastmod>2026-12-09T16:09:05.308Z</lastmod>
+    <lastmod>2026-12-10T17:52:20.029Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/changelog</loc>
-    <lastmod>2026-12-09T16:09:05.308Z</lastmod>
+    <lastmod>2026-12-10T17:52:20.029Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/tool/tatnet-t1000</loc>
-    <lastmod>2026-12-09T16:08:47.644Z</lastmod>
+    <lastmod>2026-12-10T17:52:00.533Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/tool/coder-goai</loc>
-    <lastmod>2026-12-09T16:08:49.530Z</lastmod>
+    <lastmod>2026-12-10T17:52:02.378Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/tool/github-copilot</loc>
-    <lastmod>2026-12-09T16:08:50.259Z</lastmod>
+    <lastmod>2026-12-10T17:52:03.201Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/tool/cursor</loc>
-    <lastmod>2026-12-09T16:08:50.899Z</lastmod>
+    <lastmod>2026-12-10T17:52:03.856Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/tool/claude</loc>
-    <lastmod>2026-12-09T16:08:51.424Z</lastmod>
+    <lastmod>2026-12-10T17:52:04.395Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/tool/chatgpt</loc>
-    <lastmod>2026-12-09T16:08:52.103Z</lastmod>
+    <lastmod>2026-12-10T17:52:05.128Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/tool/yandexgpt</loc>
-    <lastmod>2026-12-09T16:08:53.414Z</lastmod>
+    <lastmod>2026-12-10T17:52:06.686Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/tool/gigachat</loc>
-    <lastmod>2026-12-09T16:08:54.568Z</lastmod>
+    <lastmod>2026-12-10T17:52:09.054Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/tool/tabnine</loc>
-    <lastmod>2026-12-09T16:08:55.487Z</lastmod>
+    <lastmod>2026-12-10T17:52:10.067Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/tool/gemini</loc>
-    <lastmod>2026-12-09T16:08:56.192Z</lastmod>
+    <lastmod>2026-12-10T17:52:10.836Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/tool/windsurf</loc>
-    <lastmod>2026-12-09T16:08:56.738Z</lastmod>
+    <lastmod>2026-12-10T17:52:11.457Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ai-directory.tatnet.app/tool/perplexity</loc>
-    <lastmod>2026-12-09T16:08:57.270Z</lastmod>
+    <lastmod>2026-12-10T17:52:11.997Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

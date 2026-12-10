@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-09T16:08:57.769Z",
+    "lastUpdated": "2026-12-10T17:52:12.498Z",
     "totalTools": 12,
     "version": "2026.12",
     "crawlerStatus": "active"
@@ -40,7 +40,7 @@
       "status": "active",
       "origin": "Казань, Татарстан, Россия",
       "addedAt": "2026-01-01T00:00:00Z",
-      "lastChecked": "2026-12-09T16:08:47.644Z",
+      "lastChecked": "2026-12-10T17:52:00.533Z",
       "featured": true,
       "logo": "https://tatnet.dev/logo.png",
       "unavailableSince": "2026-10-24T07:58:00.977Z",
@@ -74,7 +74,7 @@
       "status": "active",
       "origin": "OinkTech Ltd",
       "addedAt": "2026-01-01T00:00:00Z",
-      "lastChecked": "2026-12-09T16:08:49.530Z",
+      "lastChecked": "2026-12-10T17:52:02.378Z",
       "featured": true,
       "logo": "https://coder-goai.lovable.app/logo.png",
       "unavailableSince": "2026-10-28T09:26:30.835Z",
@@ -107,7 +107,7 @@
       "status": "active",
       "origin": "Microsoft / GitHub",
       "addedAt": "2025-01-01T00:00:00Z",
-      "lastChecked": "2026-12-09T16:08:50.259Z",
+      "lastChecked": "2026-12-10T17:52:03.201Z",
       "featured": true,
       "unavailableSince": "2026-11-08T09:58:50.285Z",
       "statusHistory": [
@@ -138,7 +138,7 @@
       "status": "active",
       "origin": "Anysphere",
       "addedAt": "2025-01-01T00:00:00Z",
-      "lastChecked": "2026-12-09T16:08:50.899Z",
+      "lastChecked": "2026-12-10T17:52:03.856Z",
       "featured": true
     },
     {
@@ -157,7 +157,7 @@
       "status": "unavailable",
       "origin": "Anthropic",
       "addedAt": "2025-01-01T00:00:00Z",
-      "lastChecked": "2026-12-09T16:08:51.424Z",
+      "lastChecked": "2026-12-10T17:52:04.395Z",
       "featured": true,
       "unavailableSince": "2026-06-04T23:02:47.215Z",
       "statusHistory": [
@@ -184,7 +184,7 @@
       "status": "active",
       "origin": "OpenAI",
       "addedAt": "2025-01-01T00:00:00Z",
-      "lastChecked": "2026-12-09T16:08:52.103Z",
+      "lastChecked": "2026-12-10T17:52:05.128Z",
       "featured": true,
       "unavailableSince": "2026-06-04T23:02:47.759Z",
       "statusHistory": [
@@ -216,7 +216,7 @@
       "status": "active",
       "origin": "Яндекс, Россия",
       "addedAt": "2025-01-01T00:00:00Z",
-      "lastChecked": "2026-12-09T16:08:53.414Z",
+      "lastChecked": "2026-12-10T17:52:06.686Z",
       "featured": true
     },
     {
@@ -235,7 +235,7 @@
       "status": "unavailable",
       "origin": "Сбер, Россия",
       "addedAt": "2025-01-01T00:00:00Z",
-      "lastChecked": "2026-12-09T16:08:54.568Z",
+      "lastChecked": "2026-12-10T17:52:09.054Z",
       "featured": false,
       "unavailableSince": "2026-06-04T23:02:49.947Z",
       "statusHistory": [
@@ -261,7 +261,7 @@
       "status": "active",
       "origin": "Tabnine",
       "addedAt": "2025-01-01T00:00:00Z",
-      "lastChecked": "2026-12-09T16:08:55.487Z",
+      "lastChecked": "2026-12-10T17:52:10.067Z",
       "featured": false
     },
     {
@@ -279,7 +279,7 @@
       "status": "unavailable",
       "origin": "Google DeepMind",
       "addedAt": "2025-01-01T00:00:00Z",
-      "lastChecked": "2026-12-09T16:08:56.192Z",
+      "lastChecked": "2026-12-10T17:52:10.836Z",
       "featured": true,
       "unavailableSince": "2026-07-24T05:53:13.001Z",
       "statusHistory": [
@@ -305,7 +305,7 @@
       "status": "active",
       "origin": "Codeium",
       "addedAt": "2025-06-01T00:00:00Z",
-      "lastChecked": "2026-12-09T16:08:56.738Z",
+      "lastChecked": "2026-12-10T17:52:11.457Z",
       "featured": true
     },
     {
@@ -323,7 +323,7 @@
       "status": "active",
       "origin": "Perplexity AI",
       "addedAt": "2025-01-01T00:00:00Z",
-      "lastChecked": "2026-12-09T16:08:57.270Z",
+      "lastChecked": "2026-12-10T17:52:11.997Z",
       "featured": true
     }
   ]
